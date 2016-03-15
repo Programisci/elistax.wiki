@@ -1,4 +1,4 @@
-# Wymagania środowiskowe do przedmotiu fakultatywnego Programiści Sp. z o.o.
+## I. Wymagania środowiskowe do przedmotiu fakultatywnego Programiści Sp. z o.o.
 1. JRE 8
 2. Zmienna środowiskowa (systemowa) JAVA_HOME wskazująca na katalog instalacji JRE (tam gdzie leży katalog bin)
 3. Zmienna środowiskowa (systemowa) PATH - dopisać ścieżkę do bin w katalogu JAVA_HOME
@@ -11,7 +11,7 @@
 10. Konto GitHub
 
 
-# Tworzenie nowego projektu
+## IIa. Tworzenie nowego projektu
 1. Uruchom IntelliJ
 2. Utwórz nowy projekt
 3. Z lewej strony wybierz Spring Initializr, po prawej upewnij się, że wybrane jest JDK 1.8. NEXT
@@ -34,14 +34,14 @@
 	- zaznacz tylko całe katalogi .mvn i src oraz plik pom.xml
 	
 
-# Pobieranie projektu z repozytorium:
+## IIb. Pobieranie projektu z repozytorium:
 1. Uruchom IntelliJ
 2. Checkout from version control -> Git (lub GitHub)
 3. Podaj url repozytorium
 4. Podaj ścieżkę docelową projektu -> CLONE
 
 
-#. Baza danych, dokonfigurowywanie projektu
+## III. Baza danych, dokonfigurowywanie projektu
 1. Uruchom pgAdmin
 2. Utwórz nową, pustą bazę danych (nie dodawaj żadnych tabel, tym zajmie się Spring)
 3. W projekcie, w pliku application.properties umieść:
@@ -77,7 +77,7 @@
 	
 !!!. Pamiętaj o commicie i pushu do Gita
 
-#. Uruchamianie aplikacji
+## IV. Uruchamianie aplikacji
 	- w celu zbudowania/kompilacji projektu, w pasku po prawej stronie wybierz zakładkę Maven Projects
 	- projekt -> Lifecycle -> install -> klik klik
 	- Maven zbuduje aplikację
@@ -88,13 +88,13 @@
 		* OK -> teraz skrót do uruchamiania aplikacji pojawia się na górze, obok przycisku PLAY
 		* tuż obok jest też przycisk z robakiem używany do debugu (po prostu upewnij się, że w selekcie jest wybrany spring-boot:run)
 		
-#. Dostęp do bazy danych z poziomu IntelliJ
+## V. Dostęp do bazy danych z poziomu IntelliJ
 	- w prawym pasku wybierz zakładkę Database
 	- + -> Data source -> PostgreSQL
 	- wpisz dane bazy -> OK
 	- !!! niektóre konfiguracje projektu, jak na przykład ta mogą zostać dodane do repozytorium, nie będzie to wymagało dokonfigurowywania projektu przez każdego innego użytkownika
 		
-#. Dodanie Swaggera do projektu
+## VI. Dodanie Swaggera do projektu
 1. Do pliku pom.xml należy dodać poniższe 2 zależności:
 
 	<dependency>
@@ -133,4 +133,4 @@ public class SwaggerConfig {
 
 !!!. Pamiętaj, że po każdej zmianie w kodzie backendu należy przebudować projekt (maven/install) i ponownie uruchomić Springa (spring-boot:run)
 
-#. Przykładowy projekt jest dostępny na GitHubie pod adresem: https://github.com/pawel-dubilowicz/elistax.git
+## VII. Przykładowy projekt jest dostępny na GitHubie pod adresem: https://github.com/pawel-dubilowicz/elistax.git
