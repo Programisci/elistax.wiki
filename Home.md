@@ -110,7 +110,7 @@
 	</dependency>
 
 2. Obok klasy *Application (gdzie * to nazwa projektu) należy utworzyc nową klase:
-
+```
   @Configuration
   @EnableSwagger2
   public class SwaggerConfig {
@@ -127,7 +127,7 @@
 			.licenseUrl("https://github.com/springfox/springfox/blob/master/LICENSE").version("2.0").build();
     }
   }
-
+```
 3. Do klas DTO, zawierających model danych, który będzie wystawiany w API należy dodać nad klasą adnotację @ApiModel
 4. Swagger wg domyślnych ustawień dostępny będzie po uruchomieniu aplikacji pod http://localhost:8080/swagger-ui.html
 
