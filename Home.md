@@ -111,9 +111,9 @@
 
 2. Obok klasy *Application (gdzie * to nazwa projektu) należy utworzyc nową klase:
 
-@Configuration
-@EnableSwagger2
-public class SwaggerConfig {
+  @Configuration
+  @EnableSwagger2
+  public class SwaggerConfig {
     @Bean
     public Docket userApi() {
         return new Docket(DocumentationType.SWAGGER_2).apiInfo(apiInfo()).select().paths(apiPaths()).build();
@@ -126,11 +126,11 @@ public class SwaggerConfig {
 			.contact("Dane kontaktowe").license("Apache License Version 2.0")
 			.licenseUrl("https://github.com/springfox/springfox/blob/master/LICENSE").version("2.0").build();
     }
-}
+  }
 
 3. Do klas DTO, zawierających model danych, który będzie wystawiany w API należy dodać nad klasą adnotację @ApiModel
 4. Swagger wg domyślnych ustawień dostępny będzie po uruchomieniu aplikacji pod http://localhost:8080/swagger-ui.html
 
 !!!. Pamiętaj, że po każdej zmianie w kodzie backendu należy przebudować projekt (maven/install) i ponownie uruchomić Springa (spring-boot:run)
 
-## VII. Przykładowy projekt jest dostępny na GitHubie pod adresem: https://github.com/pawel-dubilowicz/elistax.git
+## VII. Przykładowy projekt jest dostępny na GitHubie pod adresem: https://github.com/Programisci/elistax.git
